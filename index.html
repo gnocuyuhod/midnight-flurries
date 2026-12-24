@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#020916" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Merry Christmas</title>
+    <link rel="icon" type="image/svg+xml" href="./star.svg" />
+    <style>
+      html,
+      body,
+      #root {
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: #020916;
+      }
+      .loading {
+        position: absolute;
+        inset: 0;
+        display: grid;
+        place-items: center;
+        pointer-events: none;
+      }
+      .loading img {
+        animation: glimmer 1.45s ease-in-out infinite alternate;
+        width: 36px;
+      }
+      @keyframes glimmer {
+        from {
+          opacity: 0.25;
+          transform: scale(0.7);
+        }
+        to {
+          opacity: 1;
+          transform: scale(1);
+          filter: drop-shadow(0 0 12px #65bfff);
+        }
+      }
+    </style>
+    <script type="module" crossorigin src="./index-CwGTGj44.js"></script>
+    <link rel="modulepreload" crossorigin href="./react-CrowJ5J7.js">
+    <link rel="stylesheet" crossorigin href="./index-Dnpp-co1.css">
+  </head>
+  <body>
+    <div id="root">
+      <div class="loading" role="status" aria-label="Đang chuẩn bị"><img src="./star.svg" alt="" /></div>
+    </div>
+  </body>
+</html>
